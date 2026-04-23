@@ -20,7 +20,7 @@ ScopeWeaver is an open-source platform for building **narrow AI agents**: specia
 
 Instead of treating an agent as a single chat loop with a loose collection of tools, ScopeWeaver makes capabilities explicit. Skills are declared, retrieved, validated, and executed against a controlled runtime, so the system stays inspectable as it grows more capable.
 
-Built by [URAI](https://github.com/urai-group), the AI student association at the University of Regensburg and OTH Regensburg.
+Built by [URAI](https://urai-group.com/), the AI student association at the University of Regensburg and OTH Regensburg.
 
 > Current status: ScopeWeaver is in public release preparation.
 
