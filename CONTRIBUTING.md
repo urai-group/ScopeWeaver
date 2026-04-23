@@ -63,4 +63,4 @@ Please engage in good faith, keep review discussions technical and respectful, a
 
 ## Questions
 
-For contribution and licensing questions, contact **URAI** through the repository or the [URAI organization](https://github.com/urai-group) or [URAI website](https://urai.de) until dedicated public contact channels are published.
+For contribution and licensing questions, contact **URAI** through the repository or the [URAI organization](https://github.com/urai-group) or [URAI website](https://urai-group.com) until dedicated public contact channels are published.
